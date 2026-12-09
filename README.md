@@ -18,3 +18,7 @@ SparkFun Pro Micro or Arduino Leonardo.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/timex/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
